@@ -15,7 +15,7 @@
   "license": "MIT",
   "private": true,
   "devDependencies": {
-    "@vivliostyle/cli": "^11.6.0",
+    "@vivliostyle/cli": "^11.6.1",
     "cspell": "^10.7.0",
     "textlint": "^16.1.4",
     "textlint-filter-rule-allowlist": "^4.0.0",
